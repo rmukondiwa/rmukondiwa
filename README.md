@@ -16,6 +16,7 @@ Looking for new grad software engineering roles starting summer 2027.
 - **OpenDSA:** 7 pull requests, including an autograder that checks for exact equivalence
 
 ### Projects
+- **[ngeziOS](https://github.com/rmukondiwa/ngeziOS):** a 32-bit operating system in C and x86 assembly, built on video ([watch the first kernel](https://www.youtube.com/watch?v=95qOef52z_0))
 - **[Out of Tune, Together](https://outoftunetogether.com):** a live web app built with TypeScript, Python and Supabase
 - **[ImageSegmentation](https://github.com/rmukondiwa/ImageSegmentation):** background removal in C++ using max-flow/min-cut
 
